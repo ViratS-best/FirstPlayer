@@ -11,10 +11,11 @@ FirstPlayer is a custom integrated audio and radio PCB utilizing an ESP32 microc
 # BoM
 | Component | Qty | Price(total) |
 | ---- | ----- | ----- |
-| PCB | 5 | $9.30 |
-| PCBA | 5 | $152.47 |
-| Shipping | | $46.29 |
-| Total | | $198.06 |
+| PCB | 5 | $4.00 |
+| PCBA | 2 | $60.09 |
+| ESP32-S3-WROOM-1 | 1 | $3.18 |
+| Shipping | | $38.16 |
+| Total | | $105.43 |
 
 <img width="1351" height="581" alt="Screenshot 2026-11-01 191223" src="https://github.com/user-attachments/assets/dc6af7e1-bd2c-4b22-82a1-70a4628f3223" />
 
